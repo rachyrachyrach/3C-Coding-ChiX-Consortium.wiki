@@ -1,5 +1,6 @@
 Using Git, not github
 
+Do not follow these instructions until the Videos are released.
 
 1. Git Config
 
