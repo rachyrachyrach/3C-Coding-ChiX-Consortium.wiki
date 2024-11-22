@@ -61,7 +61,7 @@ python3 manage.py runserver
 http://127.0.0.1:8000/
 ```
 
-![browser](https://github.com/rachyrachyrach/3C-Coding-ChiX-Consortium/blob/master/docs/images/screenshot_localhost.jpg)
+![browser](https://github.com/rachyrachyrach/3C-Coding-ChiX-Consortium/blob/main/docs/images/screenshot_localhost.jpg)
 
  9. `(.venv)` means you are in your virtual environment. To exit use deactivate.
 
