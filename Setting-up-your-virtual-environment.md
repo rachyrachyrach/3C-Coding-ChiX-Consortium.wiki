@@ -17,7 +17,7 @@ This follows along [video 1](https://youtu.be/bGWVAu6y7Wg).
  1. Make virtual environment for Django
     Make sure you're in the correct directory of the clone:
 ```
-/Users/rachael/git/mollymatch_site
+/Users/mollymatch/git/mollymatch_site
 ```
 
  2. This is only used once to create the environment
@@ -206,9 +206,9 @@ Editing MollyMatch.com using VS Code & Django on your computer
 ```
 http://127.0.0.1:8000/exchange/
 ```
-![browser](https://github.com/rachyrachyrach/3C-Coding-ChiX-Consortium/blob/master/docs/images/localhost_django_mollymatch_weave.jpg)
+![browser](https://github.com/rachyrachyrach/3C-Coding-ChiX-Consortium/blob/main/docs/images/localhost_django_mollymatch_weave.jpg)
 
 
 
 
-![browser](https://github.com/rachyrachyrach/3C-Coding-ChiX-Consortium/blob/master/docs/images/merge_pull_request.jpg)
+![browser](https://github.com/rachyrachyrach/3C-Coding-ChiX-Consortium/blob/main/docs/images/merge_pull_request.jpg)
