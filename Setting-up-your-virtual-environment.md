@@ -1,1 +1,1 @@
-This follows along [video 1](https://www.youtube.com/playlist?list=PLHppbKMGGt8TQyxaIa0DEmdzGEUtisgXQ). 
+This follows along [video 1](https://youtu.be/bGWVAu6y7Wg). 
